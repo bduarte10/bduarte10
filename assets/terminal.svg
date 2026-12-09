@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-label="Terminal: claude explains who Bruno Duarte is">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D97757" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#D97757" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#D97757" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c1"><rect x="0" y="62" height="34" width="0">
+      <animate attributeName="width" from="0" to="900" begin="0.4s" dur="1.6s" fill="freeze"/>
+    </rect></clipPath>
+    <clipPath id="c9"><rect x="0" y="352" height="34" width="0">
+      <animate attributeName="width" from="0" to="900" begin="6.4s" dur="1.2s" fill="freeze"/>
+    </rect></clipPath>
+    <style>
+      text { font-family: "JetBrains Mono", "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace; font-size: 16px; fill: #c9d1d9; white-space: pre; }
+      .dim { fill: #6e7681; }
+      .acc { fill: #D97757; }
+      .grn { fill: #3fb950; }
+      .blu { fill: #79c0ff; }
+      .wht { fill: #f0f6fc; font-weight: 700; }
+      .ttl { font-size: 13px; fill: #8b949e; }
+      .cur { opacity: 0; animation: blink 1s step-end 7.6s infinite; }
+      @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="418" rx="14" fill="url(#bg)" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="1" y="1" width="958" height="40" rx="14" fill="#161b22"/>
+  <rect x="1" y="27" width="958" height="14" fill="#161b22"/>
+  <line x1="1" y1="41" x2="959" y2="41" stroke="#30363d"/>
+  <circle cx="26" cy="21" r="6.5" fill="#ff5f57"/>
+  <circle cx="48" cy="21" r="6.5" fill="#febc2e"/>
+  <circle cx="70" cy="21" r="6.5" fill="#28c840"/>
+  <text x="480" y="26" text-anchor="middle" class="ttl">bduarte10 · zsh · agent mode</text>
+
+  <!-- 1: typed command -->
+  <g clip-path="url(#c1)">
+    <text x="28" y="84"><tspan class="grn">~/bduarte10</tspan> <tspan class="acc">$</tspan> claude "who is bruno duarte?"</text>
+  </g>
+
+  <!-- output lines fade in -->
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.3s" dur="0.3s" fill="freeze"/>
+    <text x="28" y="120" class="dim">● reading repos, 5+ years of production code, one very long git log...</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="3.2s" dur="0.3s" fill="freeze"/>
+    <text x="28" y="160"><tspan class="wht">Bruno Duarte</tspan><tspan class="dim">  ·  </tspan>Senior Full Stack Engineer<tspan class="dim">  ·  </tspan>São Vicente, BR</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="3.7s" dur="0.3s" fill="freeze"/>
+    <text x="28" y="192"><tspan class="acc">▸</tspan> <tspan class="dim">day job     </tspan> building the video player that powers products across <tspan class="blu">Globo</tspan></text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="4.2s" dur="0.3s" fill="freeze"/>
+    <text x="28" y="222"><tspan class="acc">▸</tspan> <tspan class="dim">home stack  </tspan> TypeScript · React · Next.js · Node</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="4.7s" dur="0.3s" fill="freeze"/>
+    <text x="28" y="252"><tspan class="acc">▸</tspan> <tspan class="dim">real stack  </tspan> whatever ships the product</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="5.2s" dur="0.3s" fill="freeze"/>
+    <text x="28" y="282"><tspan class="acc">▸</tspan> <tspan class="dim">superpower  </tspan> agents in parallel, senior judgment on top</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="5.8s" dur="0.3s" fill="freeze"/>
+    <text x="28" y="326" class="grn">✓ analysis complete. verdict: hire before the agents do.</text>
+  </g>
+
+  <!-- 9: second prompt -->
+  <g clip-path="url(#c9)">
+    <text x="28" y="374"><tspan class="grn">~/bduarte10</tspan> <tspan class="acc">$</tspan> git push origin future</text>
+  </g>
+  <rect class="cur" x="386" y="360" width="10" height="19" fill="#D97757"/>
+
+  <rect x="0" y="417" width="960" height="2" fill="url(#glow)" opacity="0.6"/>
+</svg>
