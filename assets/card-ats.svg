@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="250" viewBox="0 0 470 250" role="img" aria-label="ATS Parsing Research">
+  <defs>
+    <style>
+      .t { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .m { font-family: "JetBrains Mono", "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="468" height="248" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="28" y="44" class="t" font-size="12" font-weight="600" fill="#d2a8ff" letter-spacing="2">OPEN RESEARCH</text>
+  <text x="28" y="80" class="t" font-size="26" font-weight="700" fill="#f0f6fc">ATS Parsing Research</text>
+  <text class="t" font-size="14.5" fill="#c9d1d9">
+    <tspan x="28" y="108">How Workday, Greenhouse, Gupy, Lever</tspan>
+    <tspan x="28" y="128">and Affinda really read your resume.</tspan>
+  </text>
+  <g class="m" font-size="11.5">
+    <rect x="28" y="148" width="132" height="24" rx="6" fill="#161b22" stroke="#30363d"/><text x="94" y="164" text-anchor="middle" fill="#3fb950">✓ single column</text>
+    <rect x="168" y="148" width="116" height="24" rx="6" fill="#161b22" stroke="#30363d"/><text x="226" y="164" text-anchor="middle" fill="#3fb950">✓ MM/YYYY</text>
+    <rect x="292" y="148" width="150" height="24" rx="6" fill="#161b22" stroke="#30363d"/><text x="367" y="164" text-anchor="middle" fill="#f85149">✗ Canva export</text>
+  </g>
+  <text x="28" y="196" class="t" font-size="13" fill="#8b949e">Hands-on tests turned into rules anyone can apply.</text>
+  <text x="28" y="226" class="m" font-size="12" fill="#6e7681">Research · PT-BR · open to contributions</text>
+</svg>
