@@ -1,61 +1,89 @@
-<h1 align="left">
-  Hi there 👋 I'm Bruno Duarte
-</h1>
+<p align="center">
+  <img src="./assets/terminal.svg" alt="claude &quot;who is bruno duarte?&quot;" width="100%">
+</p>
 
-<p align="left">
-Senior Frontend Engineer passionate about building fast, scalable and high-quality web applications.
+<h3 align="center">Senior full stack engineer. Agent-native builder.<br/>I ship with AI, and I know exactly where it breaks.</h3>
 
-I specialize in React, Next.js and TypeScript, with strong experience in frontend architecture, performance optimization, design systems and developer experience.
-
-I'm also passionate about Artificial Intelligence, software architecture and cloud technologies, constantly exploring new ways to build better products.
+<p align="center">
+  <a href="https://linkedin.com/in/bduarte10"><img src="https://img.shields.io/badge/LinkedIn-bduarte10-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/based_in-São_Vicente,_BR-D97757?style=flat-square" alt="Based in São Vicente, BR">
+  <img src="https://img.shields.io/badge/status-shipping-3fb950?style=flat-square" alt="Status: shipping">
 </p>
 
 ---
 
-## 🚀 Tech Stack
+### `> whoami`
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,javascript,nodejs,java,spring,aws,docker,postgres,redis,git,github,figma,vscode" />
-</div>
+5+ years shipping production software, started on the frontend and now going wall to wall: UI, APIs, data, infra.
 
----
+Right now I'm building the **video player that powers products across [Globo](https://globo.com)**, one of the largest media companies in Latin America. Real traffic, real devices, zero patience for jank.
 
-## 💼 What I Do
+My edge is how I build. Agents do the typing, I do the thinking: specs, architecture, review and the final call. AI is my multiplier, not my crutch.
 
-- ⚛️ Build scalable React & Next.js applications
-- 🏗️ Design frontend architectures for large-scale products
-- ⚡ Optimize performance and Core Web Vitals
-- 🎨 Build and evolve Design Systems
-- ♿ Develop accessible and responsive interfaces
-- 🧪 Write reliable tests and improve code quality
-- 🤖 Build AI-powered features and developer tools
-- ☁️ Collaborate across backend and cloud environments
+### `> cat receipts.log`
 
----
+Talk is cheap, so this section updates itself every day from my public commit history.
 
-## 🌱 Currently Exploring
+<!-- AGENT-STATS:START -->
+| | |
+|---|---|
+| 🤖 Commits co-authored with AI agents this year | **...** |
+| 📈 Share of my public commits | **...** |
+| 🔨 Currently shipping | **...** |
 
-- AI Agents
-- LLM Integrations
-- System Design
-- Cloud Architecture
+<sub>Auto-updated by a GitHub Action. Last run: ...</sub>
+<!-- AGENT-STATS:END -->
 
----
+### `> how --i-build`
 
-## 🌎 Connect With Me
+```
+ spec ──▶ plan ──▶ agents in parallel ──▶ verification gates ──▶ my review ──▶ ship
+   ▲                                                                            │
+   └──────────────────────── post-mortem: the harness learns ◀──────────────────┘
+```
 
-<p align="left">
-<a href="https://linkedin.com/in/bduarte10">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-</p>
+- **Spec first.** Nothing gets built without a written spec. Agents are fast; fast in the wrong direction is just expensive.
+- **A real harness.** `CLAUDE.md` conventions, custom skills, hooks and MCP servers tuned to each codebase.
+- **Parallel agents, strict gates.** Multiple agents on separate tasks, every PR through typed checks, tests and automated review before it reaches me.
+- **Failures become rules.** When an agent screws up, I write the post-mortem and turn it into a harness rule so it never happens twice. See the [harness evolution log](https://github.com/bduarte10/hookpilot/blob/main/docs/HARNESS_EVOLUTION.md) in HookPilot.
 
----
+### `> ls ./featured`
 
-## ⚡ Beyond Code
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- 🧠 Curious by nature — I enjoy solving complex problems.
-- 🌌 Interested in philosophy, astronomy and physics.
-- 🏐 Former volleyball player.
-- 🎸 Learning guitar.
-- ☕ Always learning something new.
+**[🪝 HookPilot](https://github.com/bduarte10/hookpilot)**<br/>
+Webhook control plane for customer integrations, built end to end with AI agents as a reference architecture.<br/><br/>
+HMAC verification with secret rotation, DB-enforced idempotency (proven under a 10-way concurrent race), retries with circuit breakers, dead-letter replay, schema drift detection and a built-in chaos simulator. 8-gate verification pipeline.<br/><br/>
+<sub>Python · FastAPI · PostgreSQL · Next.js 15 · React 19 · MCP</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[🔍 ATS Parsing Research](https://github.com/bduarte10/ats-parsing-research)**<br/>
+Community research on how Workday, Greenhouse, Gupy, Lever and Affinda actually parse resumes, and why good candidates get filtered out by a robot.<br/><br/>
+Hands-on tests on layouts, date formats and file exports, turned into practical rules anyone can apply today.<br/><br/>
+<sub>Research · Portuguese · open to contributions</sub>
+
+</td>
+</tr>
+</table>
+
+### `> cat stack.ts`
+
+```ts
+const bruno = {
+  home: ["TypeScript", "React", "Next.js", "Node.js"],
+  alsoShippedWith: ["Python/FastAPI", "Java/Spring Boot", "C#/.NET", "PostgreSQL", "Kafka", "Redis"],
+  newStack: (docs: string) => "productive in a weekend, dangerous in a week",
+  belief: "stacks are tools. the product is the job.",
+} as const;
+```
+
+### `> echo $CONTACT`
+
+Open to ambitious teams, hard problems and a good PR review argument.<br/>
+Best place to reach me: **[LinkedIn](https://linkedin.com/in/bduarte10)**.
+
+<p align="center"><sub>Yes, an agent helped write this README. Obviously. I reviewed every line. 🇧🇷</sub></p>
