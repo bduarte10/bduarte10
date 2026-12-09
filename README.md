@@ -27,11 +27,11 @@ Talk is cheap, so this section updates itself every day from my public commit hi
 <!-- AGENT-STATS:START -->
 | | |
 |---|---|
-| 🤖 Commits co-authored with AI agents this year | **...** |
-| 📈 Share of my public commits | **...** |
-| 🔨 Currently shipping | **...** |
+| 🤖 Commits co-authored with AI agents in 2026 | **57** |
+| 📈 Share of my 136 public commits this year | **42%** |
+| 🔨 Currently shipping | [hookpilot](https://github.com/bduarte10/hookpilot) · Customer Integration & Webhook Control Plane built 100% agentically with Next.js, FastAPI, PostgreSQL, OpenAPI codegen, Antigravity MCP App & multi-agent workflows |
 
-<sub>Auto-updated by a GitHub Action. Last run: ...</sub>
+<sub>Auto-updated by a GitHub Action. Last run: 2026-12-09</sub>
 <!-- AGENT-STATS:END -->
 
 ### `> how --i-build`
