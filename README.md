@@ -49,38 +49,13 @@ Talk is cheap, so this section updates itself every day from my public commit hi
 
 ### `> ls ./featured`
 
-<table>
-<tr>
-<td colspan="2" valign="top">
-
-<h3>🚗 Platewise</h3>
-
-<img src="https://img.shields.io/badge/●_in_production-3fb950?style=for-the-badge" alt="In production"> <img src="https://img.shields.io/badge/💸_paying_customer-D97757?style=for-the-badge" alt="Paying customer"><br/><br/>
-Pay-per-call B2B API that turns a Brazilian license plate into vehicle data and FIPE market value, with 12-month price history.<br/><br/>
-Prepaid balance billed per lookup, Pix top-ups via Mercado Pago webhooks, 180-day cache with automatic monthly FIPE repricing, and graceful degradation: if the upstream provider is down, stale cache is served and the customer is never charged.<br/><br/>
-<sub>Node 24 · TypeScript · PostgreSQL · Google Cloud Run · Pix · OpenAPI</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[🪝 HookPilot](https://github.com/bduarte10/hookpilot)**<br/>
-Webhook control plane for customer integrations, built end to end with AI agents as a reference architecture.<br/><br/>
-HMAC verification with secret rotation, DB-enforced idempotency (proven under a 10-way concurrent race), retries with circuit breakers, dead-letter replay, schema drift detection and a built-in chaos simulator. 8-gate verification pipeline.<br/><br/>
-<sub>Python · FastAPI · PostgreSQL · Next.js 15 · React 19 · MCP</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[🔍 ATS Parsing Research](https://github.com/bduarte10/ats-parsing-research)**<br/>
-Community research on how Workday, Greenhouse, Gupy, Lever and Affinda actually parse resumes, and why good candidates get filtered out by a robot.<br/><br/>
-Hands-on tests on layouts, date formats and file exports, turned into practical rules anyone can apply today.<br/><br/>
-<sub>Research · Portuguese · open to contributions</sub>
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="./assets/card-platewise.svg" alt="Platewise: pay-per-call B2B API for vehicle data and FIPE value by license plate. Live in production with a paying customer." width="100%">
+</p>
+<p align="center">
+  <a href="https://github.com/bduarte10/hookpilot"><img src="./assets/card-hookpilot.svg" alt="HookPilot: webhook control plane built with AI agents" width="49%"></a>
+  <a href="https://github.com/bduarte10/ats-parsing-research"><img src="./assets/card-ats.svg" alt="ATS Parsing Research" width="49%"></a>
+</p>
 
 ### `> cat stack.ts`
 
