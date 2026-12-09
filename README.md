@@ -53,7 +53,9 @@ Talk is cheap, so this section updates itself every day from my public commit hi
 <tr>
 <td colspan="2" valign="top">
 
-**🚗 Platewise** · <sub>in production, paying customer</sub><br/>
+<h3>🚗 Platewise</h3>
+
+<img src="https://img.shields.io/badge/●_in_production-3fb950?style=for-the-badge" alt="In production"> <img src="https://img.shields.io/badge/💸_paying_customer-D97757?style=for-the-badge" alt="Paying customer"><br/><br/>
 Pay-per-call B2B API that turns a Brazilian license plate into vehicle data and FIPE market value, with 12-month price history.<br/><br/>
 Prepaid balance billed per lookup, Pix top-ups via Mercado Pago webhooks, 180-day cache with automatic monthly FIPE repricing, and graceful degradation: if the upstream provider is down, stale cache is served and the customer is never charged.<br/><br/>
 <sub>Node 24 · TypeScript · PostgreSQL · Google Cloud Run · Pix · OpenAPI</sub>
