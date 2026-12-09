@@ -51,6 +51,16 @@ Talk is cheap, so this section updates itself every day from my public commit hi
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+**🚗 Platewise** · <sub>in production, paying customer</sub><br/>
+Pay-per-call B2B API that turns a Brazilian license plate into vehicle data and FIPE market value, with 12-month price history.<br/><br/>
+Prepaid balance billed per lookup, Pix top-ups via Mercado Pago webhooks, 180-day cache with automatic monthly FIPE repricing, and graceful degradation: if the upstream provider is down, stale cache is served and the customer is never charged.<br/><br/>
+<sub>Node 24 · TypeScript · PostgreSQL · Google Cloud Run · Pix · OpenAPI</sub>
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **[🪝 HookPilot](https://github.com/bduarte10/hookpilot)**<br/>
