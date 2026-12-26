@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-label="Platewise: live in production with a paying customer">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-label="Platewise: pay-per-call B2B API for vehicle data, live in production">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#1a1310"/>
@@ -20,7 +20,7 @@
   <rect x="1" y="1" width="958" height="298" rx="16" fill="url(#glow)"/>
 
   <!-- left -->
-  <text x="40" y="56" class="t" font-size="13" font-weight="600" fill="#D97757" letter-spacing="2">FLAGSHIP · SIDE BUSINESS</text>
+  <text x="40" y="56" class="t" font-size="13" font-weight="600" fill="#D97757" letter-spacing="2">FLAGSHIP · SIDE PROJECT</text>
 
   <circle class="pulse" cx="59" cy="84" r="5" fill="#3fb950"/>
   <circle cx="59" cy="84" r="5" fill="#3fb950"/>
@@ -28,8 +28,6 @@
 
   <rect x="248" y="70" width="140" height="26" rx="13" fill="#3fb950" fill-opacity="0.14" stroke="#3fb950" stroke-opacity="0.6"/>
   <text x="318" y="88" text-anchor="middle" class="t" font-size="12" font-weight="700" fill="#3fb950" letter-spacing="1">LIVE IN PROD</text>
-  <rect x="398" y="70" width="160" height="26" rx="13" fill="#D97757" fill-opacity="0.14" stroke="#D97757" stroke-opacity="0.7"/>
-  <text x="478" y="88" text-anchor="middle" class="t" font-size="12" font-weight="700" fill="#D97757" letter-spacing="1">PAYING CUSTOMER</text>
 
   <text class="t" font-size="16" fill="#c9d1d9">
     <tspan x="40" y="134">Pay-per-call B2B API: Brazilian license plate in,</tspan>

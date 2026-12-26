@@ -62,7 +62,7 @@
     <text x="28" y="282"><tspan class="acc">▸</tspan> <tspan class="dim">superpower  </tspan> agents in parallel, senior judgment on top</text>
   </g>
   <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="5.8s" dur="0.3s" fill="freeze"/>
-    <text x="28" y="326" class="grn">✓ analysis complete. verdict: hire before the agents do.</text>
+    <text x="28" y="326" class="grn">✓ analysis complete. verdict: ships with agents, reviews every line.</text>
   </g>
 
   <!-- 9: second prompt -->

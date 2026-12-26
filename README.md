@@ -50,7 +50,7 @@ Talk is cheap, so this section updates itself every day from my public commit hi
 ### `> ls ./featured`
 
 <p align="center">
-  <img src="./assets/card-platewise.svg" alt="Platewise: pay-per-call B2B API for vehicle data and FIPE value by license plate. Live in production with a paying customer." width="100%">
+  <img src="./assets/card-platewise.svg" alt="Platewise: pay-per-call B2B API for vehicle data and FIPE value by license plate." width="100%">
 </p>
 <p align="center">
   <a href="https://github.com/bduarte10/hookpilot"><img src="./assets/card-hookpilot.svg" alt="HookPilot: webhook control plane built with AI agents" width="49%"></a>
@@ -70,7 +70,7 @@ const bruno = {
 
 ### `> echo $CONTACT`
 
-Open to ambitious teams, hard problems and a good PR review argument.<br/>
+Always up for hard problems and a good PR review argument.<br/>
 Best place to reach me: **[LinkedIn](https://linkedin.com/in/bduarte10)**.
 
 <p align="center"><sub>Yes, an agent helped write this README. Obviously. I reviewed every line. 🇧🇷</sub></p>
