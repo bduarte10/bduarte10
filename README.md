@@ -28,10 +28,10 @@ Talk is cheap, so this section updates itself every day from my public commit hi
 | | |
 |---|---|
 | 🤖 Commits co-authored with AI agents in 2026 | **57** |
-| 📈 Share of my 144 public commits this year | **40%** |
+| 📈 Share of my 145 public commits this year | **39%** |
 | 🔨 Currently shipping | [kora_lp](https://github.com/bduarte10/kora_lp) |
 
-<sub>Auto-updated by a GitHub Action. Last run: 2026-12-27</sub>
+<sub>Auto-updated by a GitHub Action. Last run: 2026-12-28</sub>
 <!-- AGENT-STATS:END -->
 
 ### `> how --i-build`
