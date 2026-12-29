@@ -28,10 +28,10 @@ Talk is cheap, so this section updates itself every day from my public commit hi
 | | |
 |---|---|
 | 🤖 Commits co-authored with AI agents in 2026 | **57** |
-| 📈 Share of my 145 public commits this year | **39%** |
-| 🔨 Currently shipping | [kora_lp](https://github.com/bduarte10/kora_lp) |
+| 📈 Share of my 146 public commits this year | **39%** |
+| 🔨 Currently shipping | [fuel](https://github.com/bduarte10/fuel) · Aba lateral para Mac com os limites restantes de Claude, Antigravity, Copilot e Muse |
 
-<sub>Auto-updated by a GitHub Action. Last run: 2026-12-28</sub>
+<sub>Auto-updated by a GitHub Action. Last run: 2026-12-29</sub>
 <!-- AGENT-STATS:END -->
 
 ### `> how --i-build`
