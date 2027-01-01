@@ -27,11 +27,11 @@ Talk is cheap, so this section updates itself every day from my public commit hi
 <!-- AGENT-STATS:START -->
 | | |
 |---|---|
-| 🤖 Commits co-authored with AI agents in 2026 | **57** |
-| 📈 Share of my 149 public commits this year | **38%** |
+| 🤖 Commits co-authored with AI agents in 2027 | **0** |
+| 📈 Share of my 0 public commits this year | **0%** |
 | 🔨 Currently shipping | [fuel](https://github.com/bduarte10/fuel) · Aba lateral para Mac com os limites restantes de Claude, Antigravity, Copilot e Muse |
 
-<sub>Auto-updated by a GitHub Action. Last run: 2026-12-31</sub>
+<sub>Auto-updated by a GitHub Action. Last run: 2027-01-01</sub>
 <!-- AGENT-STATS:END -->
 
 ### `> how --i-build`
